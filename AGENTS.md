@@ -2,6 +2,7 @@
 
 ## Status (as of December 11, 2026)
 
+- **Activity:** not active right now, but it may be soon.
 - **Shipped:** nothing yet. Discovery is complete and this repo is a scaffold.
 - **Open:** Phase 1 has not started and no developers are assigned. No stack is chosen.
 - **Next:** assign a team, then confirm Phase 1 scope with Cayden using the private running doc.
