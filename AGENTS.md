@@ -1,5 +1,12 @@
 # Green Valley Hospitality agent guide
 
+## Status (as of December 11, 2026)
+
+- **Shipped:** nothing yet. Discovery is complete and this repo is a scaffold.
+- **Open:** Phase 1 has not started and no developers are assigned. No stack is chosen.
+- **Next:** assign a team, then confirm Phase 1 scope with Cayden using the private running doc.
+- **Waiting on:** club leadership to assign the team and pick up the work.
+
 ## Purpose
 
 This project automates daily sales reporting for Green Valley Hospitality's restaurants so each day's figures reach the company's reporting spreadsheets without being retyped. Student developers in Pomfret School's Civic AI Club build the tool for Green Valley Hospitality, LLC.
